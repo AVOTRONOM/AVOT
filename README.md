@@ -1,5 +1,7 @@
 <div align="center">
-![AVOTRONOM](./banner.png)
+
+<img src="./banner.png" alt="AVOTRONOM" width="100%">
+
 # AVOTRONOM
 
 ### Autonomous agent protocol on Solana
