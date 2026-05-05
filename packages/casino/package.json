@@ -1,0 +1,32 @@
+{
+  "name": "@avotronom/casino",
+  "version": "0.0.0",
+  "description": "8 games: Crash, Plinko, Dice, Coinflip, Roulette, Slots, Mines, Limbo. ORAO VRF. $1 USDC bets. 5% house edge. (Module 04)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "*",
+    "@solana/web3.js": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "casino",
+    "module-04"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@avotronom/x402",
+  "version": "0.0.0",
+  "description": "HTTP 402 micropayments on Solana. Sub-second settlement, ~$0.0005 per tx. Free public facilitator endpoint. USDC + SOL. (Module 02)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/web3.js": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "x402",
+    "module-02"
+  ]
+}

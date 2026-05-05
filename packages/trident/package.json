@@ -1,0 +1,31 @@
+{
+  "name": "@avotronom/trident",
+  "version": "0.0.0",
+  "description": "Multi-agent security scanner for Solana programs. 500+ checklist across 19 domains. PDF report. (Module 10)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "trident",
+    "module-10"
+  ]
+}

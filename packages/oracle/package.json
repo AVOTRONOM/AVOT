@@ -1,0 +1,32 @@
+{
+  "name": "@avotronom/oracle",
+  "version": "0.0.0",
+  "description": "Real-time prices via Pyth Network. Verifiable randomness via ORAO + Switchboard. Sub-400ms feeds, deterministic outcomes. (Module 05)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pythnetwork/client": "*",
+    "@orao-network/solana-vrf": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "oracle",
+    "module-05"
+  ]
+}

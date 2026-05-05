@@ -1,0 +1,32 @@
+{
+  "name": "@avotronom/blinks",
+  "version": "0.0.0",
+  "description": "Turn any transaction into a shareable link. Pay from a tweet, a chat, a card. Native Action standard. (Module 08)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/actions": "*",
+    "@solana/web3.js": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "blinks",
+    "module-08"
+  ]
+}

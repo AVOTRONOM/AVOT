@@ -1,0 +1,33 @@
+{
+  "name": "@avotronom/registry",
+  "version": "0.0.0",
+  "description": "ERC-8004 compatible identity & reputation, native Solana via Token-2022. Cross-chain resolvable, wallet-visible. (Module 03)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/web3.js": "*",
+    "@coral-xyz/anchor": "*",
+    "@solana/spl-token": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "registry",
+    "module-03"
+  ]
+}

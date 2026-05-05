@@ -1,0 +1,47 @@
+{
+  "name": "avotronom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Autonomous agent protocol on Solana. Carries the world. One module at a time.",
+  "homepage": "https://avotronom.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AVOTRONOM/AVOT.git"
+  },
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r clean && rm -rf node_modules",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "release": "node scripts/release.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.1.0",
+  "keywords": [
+    "solana",
+    "ai-agent",
+    "autonomous-agent",
+    "web3",
+    "protocol",
+    "anchor",
+    "token-2022",
+    "x402",
+    "jupiter",
+    "pyth"
+  ]
+}

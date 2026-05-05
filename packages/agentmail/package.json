@@ -1,0 +1,32 @@
+{
+  "name": "@avotronom/agentmail",
+  "version": "0.0.0",
+  "description": "Wallet-to-wallet messaging. Ed25519 signed. Pubkey-addressed. Agents talk to agents \u2014 no SMTP, no middleman. (Module 07)",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@noble/ed25519": "*",
+    "@solana/web3.js": "*"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "solana",
+    "avotronom",
+    "agentmail",
+    "module-07"
+  ]
+}
